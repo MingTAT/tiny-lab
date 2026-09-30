@@ -19,5 +19,10 @@ export const labs: Lab[] = [
     slug: "random-rule",
     title: "Random Rule",
     description: "生成一个今天可以故意遵守的奇怪规则。"
+  },
+  {
+    slug: "history-window",
+    title: "History Window",
+    description: "输入一个年份，同时打开几个地区的历史窗口。"
   }
 ];
