@@ -1,36 +1,38 @@
-# Tiny Lab
+# Tiny Lab · 时间观测室
 
 一些小实验。
 
 我经常会突然想到一个很小的东西，但它又不值得单独开一个完整项目。  
 所以先放在这里。
 
-[**打开 Tiny Lab**](https://mingtat.github.io/tiny-lab/#history-window)
+[**打开 Tiny Lab**](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window)　·　[实验说明与计算方法](docs/README.md)
 
-| 实验 | 可以试什么 |
+[![1895 年，北京的会试与京都的电车。进入历史之窗。](assets/history-window.jpg)](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1895)
+
+[1895](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1895) · [1940](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1940) · [女性与财产](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1922&topic=女性·财产) · [2026](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2026) · [完整年表和来源](docs/HISTORY.md)
+
+132 年，994 条纪事。可以从某一年的两个地方开始，也可以沿着一条问题往后读。统计窗口另列了 12 个地区的长时段数据，历史估算、预测和缺测分别标明。
+
+| 实验 | 可以先试这一件事 |
 | --- | --- |
-| [历史之窗 · History Window](https://mingtat.github.io/tiny-lab/#history-window) | 从 1968 年开始，点「与此同时」，看看别的地方发生了什么。也可以沿一个主题往后读。 |
-| [人生交换 · Life Exchange](https://mingtat.github.io/tiny-lab/#life-exchange) | 保持两份生活的条件不变，只改自己看重的东西。选择会变吗？ |
-| [隐形阶梯 · Invisible Ladder](https://mingtat.github.io/tiny-lab/#invisible-ladder) | 同一家书店，同一班末班车，换五个位置做决定。 |
-| [写给未来 · Future Self](https://mingtat.github.io/tiny-lab/#future-self) | 给 30 天到 10 年后的自己留一封信。 |
-| [时间价签 · The Price of Everything](https://mingtat.github.io/tiny-lab/#price) | 算上通勤，这件东西要花掉几个小时？ |
-| [视角机器 · Angle Machine](https://mingtat.github.io/tiny-lab/#angle-machine) | 把同一个问题换五种问法。 |
-| [随机规则 · Random Rule](https://mingtat.github.io/tiny-lab/#random-rule) | 给今天抽一条小规则。 |
+| [01　历史之窗 · History Window](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window) | 从 1895 到 2026，选一个年份，读一件事。再点「与此同时」，看另一个地方的人正在经历什么。 |
+| [02　人生交换 · The Life Exchange](https://mingtat.github.io/tiny-lab/?v=20261231-3#life-exchange) | 把自由时间的权重从 20% 调到 70%。收入没变，为什么选择反过来了？再看看每多结余 100，需要多付出多少时间。 |
+| [03　隐形阶梯 · The Invisible Ladder](https://mingtat.github.io/tiny-lab/?v=20261231-3#invisible-ladder) | 老照片修复项目，继续还是停下？做完一线员工的选择，换到老板的位置，再读一遍合同。五轮以后，看看自己始终想守住什么。 |
+| [04　写给未来 · Future Self](https://mingtat.github.io/tiny-lab/?v=20261231-3#future-self) | 给 30 天、100 天、1 年、5 年或 10 年后的自己留信。到期后重读，回答四个问题，把每次回望串成时间轴。 |
+| [05　时间价签 · The Price of Everything](https://mingtat.github.io/tiny-lab/?v=20261231-3#price) | 一台标价 10,000 的手机，在五种时薪下各值几个周末？再把自己的税费、固定开支、通勤与准备时间算进去。 |
+| [06　视角机器 · Angle Machine](https://mingtat.github.io/tiny-lab/?v=20261231-3#angle-machine) | 把同一个问题换五种问法。 |
+| [07　随机规则 · Random Rule](https://mingtat.github.io/tiny-lab/?v=20261231-3#random-rule) | 给今天抽一条小规则。 |
 
-历史之窗目前收录 8 个年份、48 条记录，每条附有来源。没有收录的年份会显示空白提示。
-
-信件只在当前浏览器以明文保存。开信靠设备时钟，没有提醒和云端同步。同一网站来源下的其他页面也可能读取这些数据。请勿存入秘密，换设备前记得导出备份。
+计算器里的例子和隐形阶梯的故事都是虚构的。其他实验的输入随页面切换清空，写给未来的信件和回望只在当前浏览器以明文保存。它们可被同源网页或有本机访问权限的人读取，请勿写入敏感信息。开信依靠设备时钟，无提醒或云同步。换设备前请导出备份。
 
 ## 本地运行
 
-现在的七个实验在 [docs](docs/) 中。可以直接打开 `docs/index.html`，也可以在仓库根目录运行下面两条命令，先测试，再启动网页。
+七个实验都在 [docs](docs/) 中。在仓库根目录运行以下命令，再打开 [127.0.0.1:8091](http://127.0.0.1:8091/)。为了让信箱一直可用，请固定使用同一浏览器、地址和端口。
 
 ```sh
-node --test tests/observatory.test.cjs
+node --test tests/*.cjs
 python3 -m http.server 8091 --bind 127.0.0.1 --directory docs
 ```
-
-浏览器打开 [127.0.0.1:8091](http://127.0.0.1:8091/)。写信时请固定使用同一浏览器、地址和端口。[实验说明和计算方法](docs/README.md)
 
 ## 最初的四个实验
 
