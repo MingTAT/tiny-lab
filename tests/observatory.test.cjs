@@ -184,7 +184,7 @@ function laboratory(){
   let tick=now;
   class Clock extends Date {static now(){return tick}}
   const ctx={
-    Blob, window:{mountChronicle(el){el.textContent="history mounted"},HISTORY_DATA:loadHistory(),scrollTo(){},addEventListener(k,fn){events[k]=fn}},
+    Blob, URLSearchParams, window:{mountChronicle(el){el.textContent="history mounted"},HISTORY_DATA:loadHistory(),scrollTo(){},addEventListener(k,fn){events[k]=fn}},
     Tiny:api,document,location:{hash:'',hostname:'mingtat.github.io'},setTimeout(){},clearTimeout(){},Date:Clock,
     localStorage:{getItem:k=>saved.get(k),setItem:(k,v)=>saved.set(k,v)}
   };
@@ -202,7 +202,7 @@ test('landing page and deep links mount the chronicle on the full stage',()=>{
   assert.match(node('.chapters').innerHTML,/history-window" aria-current="page"/);
 });
 test('ladder completes five choices, switches story and resets',()=>{
-  const {node,go}=laboratory();go('invisible-ladder');
+  const {node,go}=laboratory();go('invisible-ladder?mode=free');
   for(let i=0;i<5;i++)node('answer'+(i%2)).click();
   assert.match(node('#lab').innerHTML,/改变了 4 次/);
   assert.match(node('#lab').innerHTML,/财务稳定/);

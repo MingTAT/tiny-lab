@@ -113,3 +113,41 @@
 .hwSearch div{display:grid;max-height:320px;overflow:auto}
 .hwSearch button{text-align:left;border:0;border-bottom:1px solid var(--line)}
 @media(max-width:460px){.hwScale div button:nth-child(7){display:none}.hwSearch input{width:78%}}
+
+/* Reading controls are positioned on the same projection as the ink map. */
+.hwChart{position:relative;isolation:isolate;margin:0}
+.hw .hwMark{position:absolute;transform:translate(-50%,-50%);font-size:12px;font-weight:500;padding:2px 6px;line-height:1.5;border:1px solid transparent;background:#f8f7f2df;border-radius:16px;white-space:nowrap;min-height:26px;color:var(--ink)}
+.hw .hwMark.first,.hw .hwMark.second{color:white;background:var(--ink)}
+.hw .hwMark.second{background:var(--red)}
+.hw .hwMark:hover{background:var(--paper);color:var(--red)}
+.hwMap>div{position:static;justify-content:flex-end;flex-wrap:wrap;margin:0 2% 4px 0;pointer-events:none;overflow-wrap:anywhere}
+.hwLinks{gap:10px 18px}
+.hwLenses{margin:0 0 15px}
+.hwGuide{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:14px}
+.hwGuide button{padding:5px 12px;margin-left:6px}
+.hw #hwGoodsResult h3{font:normal clamp(29px,3.4vw,42px) var(--song)}
+.hwElapsed{height:5px;background:#dce4df;margin:7px 0 17px}
+.hwElapsed i{display:block;min-width:2px;height:100%;background:var(--ink)}
+.hw #hwGoodsResult article+article i{background:var(--red)}
+.hw #hwGoodsResult .hwActions{align-items:baseline}
+.hw #hwGoodsResult .hwActions a{font-size:14px;font-weight:600}
+.hw #hwGoods>p,.hw #hwGoodsResult p{font-size:14px;color:var(--muted)}
+.hw #hwGoodsResult p.hwDelta{font:600 18px/1.7 var(--song);margin:18px 0 6px;color:var(--ink)}
+.hwScroll{max-height:330px;overflow:auto}
+.hwScroll table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.hwScroll td,.hwScroll th{text-align:right;padding:7px 4px;border-bottom:1px solid var(--line)}
+.hwScroll th{position:sticky;top:0;background:var(--paper)}
+.hwScroll td:first-child,.hwScroll th:first-child{text-align:left}
+.hwScroll button{padding:2px 5px;border:0;color:var(--red)}
+@media(max-width:760px){
+ .hw .hwMark{font-size:11px;min-height:24px;padding:1px 4px}
+ .hwLinks{gap:5px 13px}
+ .hwMap>div{justify-content:center;margin:5px 0}
+ .hw .hwMark[data-land="中国"]{margin-left:-7px}
+ .hw .hwMark[data-land="日本"]{margin-left:3px}
+ .hwGuide div{display:flex;justify-content:space-between;width:100%}
+ .hwGuide button{margin-left:0}
+ .hwLenses button{font-size:13px}
+}
+.hw #hwGoodsResult p.hwDelta{overflow-wrap:anywhere;text-wrap:balance;font-size:clamp(16px,2.4vw,18px);line-break:anywhere}
+.hw .hwGuide>span{min-width:0;overflow-wrap:anywhere}

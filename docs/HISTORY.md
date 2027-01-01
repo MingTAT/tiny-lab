@@ -1,20 +1,32 @@
 # 历史之窗 · 1895–2026
 
-[进入历史之窗](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window)　·　[其他实验](README.md)
+[进入历史之窗](https://mingtat.github.io/tiny-lab/?v=3.0#history-window)　·　[其他实验](README.md)
 
 同一年的几件事，彼此可能并不相识。在 1895 年的北京，有人来参加会试。在京都，有人第一次坐上街头的电车。在马里兰的一份报纸上，有人打听一辆旧自行车还能抵多少钱。
 
-**132 年，994 条纪事，每年 7 至 14 条。** 每年都能读到中国、日本、欧洲、美国、非洲和澳大利亚的记录。各地史料分布并不均匀。日本有一条贯穿多年的公共交通线，非洲取材涉及多个国家的社会、殖民、独立和日常生活，欧洲包含按奖项年份整理的科学与文学记录。六个观察范围有大有小，用来并读不同地方的生活，并不代表每个国家。
-
+**132 年，1,715 条纪事，1,451 个统计视角。** 每年 12 至 20 条纪事，另列 10 或 11 个带出处的数值比较。两类合计每年 23 至 30 项。每一年都有来自中国、日本、欧洲、美国、非洲和澳大利亚的记录，选材还包括南美洲、南亚等地。欧洲和非洲是跨国观察范围，不能代表全部国家。
+ 
 ## 怎么读
 
+- 点击地图地名打开当地记录，再点可以换一条。在三地人生中可以固定地区，拖动时间滑杆一同往前走。默认的并读组合共 30 种，1895 年仍从北京与京都出发。只有 1895、1968、2008 三个开场特意并读日本交通。旧的日本交通 130 条和按诺奖归属年收录的 236 条放在专题档案，搜索与主题漫游仍能读到。
+- [政治与权力](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1931&lens=0)、经济与商业、科学与技术、普通人的一天、女性与家庭、艺术与思想、战争与社会、世界的连接。每年八个视角都能找到至少一条纪事，允许同一条从不同问题切入。统计不参与这一检查。选择问题后可在卡片上方逐年翻页。
+- [如果生在 1895 年的上海](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1895&voyage=solo) 与 [三地一起走](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1895&voyage=three) 使用虚构家庭。个人选择、史实与资料缺口分列，2026 年之后不填故事。上海专题的资料和逐条说明见 [voyage.js](voyage.js)。
 - 点击一条记录里的「与此同时」，保留这件事，再翻到同一年另一地区的记录。点击右侧的「从这里继续」，就以它为下一次阅读的起点。只比较年份，不暗示事件之间存在因果联系。
 - 想知道女性何时能继承、管理和处分财产，可以在主题漫游里依次阅读英国、美国、卢旺达、肯尼亚和塞拉利昂的记录。法律文字与实际处境可能不同。选择女性教育、工作或公共生活，会切换下方的统计指标。
 - 点击卡片下方的来源可读政府公报、报刊影像、大学或博物馆档案、研究报告及机构年表。部分链接通向整份年表，请在原文中搜索年份、地名或人名。文学卡片里的问题是阅读提示。奖项的归属年可能早于公布年份，研究和作品也可能在此之前很久就已完成。
 
+## 个人与公共记录
+
+新加的 [crossings.js](crossings.js) 包含 721 条纪事。每行依次列出地区、地点、主题、标题、中文摘要和来源。日本、欧洲、艺术与思想、社会与变迁、女性与家庭五条线各 132 条，另补 61 条政治经济资料。读其中的年份要区分立法、公布和实施。企业年表适合查某产品的上市年份，不能证明所有家庭都在那一年开始使用它。馆藏记录指作品的制作年份，电影节条目指获奖年份。
+
+- [日本国会图书馆](https://www.ndl.go.jp/modern/e/utility/chronology.html)、[日本国立公文书馆](https://www.archives.go.jp/exhibition/digital/woman/history.html)、[德国历史博物馆](https://www.dhm.de/lemo/jahreschronik/1895) 和 [德国历史之家](https://www.hdg.de/lemo/jahreschronik/1989.html) 是主要交叉年表。博物馆、大学、报刊、联合国机构等单独来源列在每张卡里。原文有不同语言，部分网站要求开启脚本。
+- [美国众议院席位](https://history.house.gov/Institution/Party-Divisions/Party-Divisions/) 取每届初次选举结果。1931 年等例子另有补选，不能据此推断具体某日的表决人数。[美国国内邮资](https://about.usps.com/who/profile/history/domestic-letter-rates-since-1863.htm) 取每年 11 月末首盎司费率。
+- [百年价签](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1901&goods=eggs) 提供 9 类、303 组有价有薪的记录。原始单位、单品与工资分别见 [receipts.js](receipts.js)。价签除以同年制造业毛时薪，结果可带入实验 05。早期食物取 [BLS 表 18、19](https://www.bls.gov/opub/100-years-of-u-s-consumer-spending.pdf#page=35)。1934 年食物没有配 1935 年工资。近期采用 [BLS 月时薪](https://fred.stlouisfed.org/data/AHEMAN) 与城市食品 11 月均价，牛奶每美制加仑除以二。住宅取 [第三季度成交中位数](https://fred.stlouisfed.org/data/MSPUS)，工资仍取该年 11 月。报纸广告、厂家建议价和零售平均价均在相应样本上标明。
+- [相隔百年的自行车](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1901&goods=bike) 是两款不同的车。书是同一部作品两次定价。票价没有折扣。单品价格不根据 CPI 填补，以下长期指数单独呈现。
+
 ## 底表和口径
 
-[逐年纪事、来源和数表](years.js) 包含 946 条，原来的 [八年专题](history-data.js) 保留 48 条。统计卡不计入纪事总数。每条新纪事依序记录来源编号、观察范围、地点、主题、标题、正文。来源编号对应同一文件的 `refs`。来源有些是一手资料，有些是后来的机构整理，原件的可用性由各机构维护。
+[逐年纪事、来源和数表](years.js) 包含 946 条，原来的 [八年专题](history-data.js) 保留 48 条。统计卡不计入纪事总数。原表每条纪事依序记录来源编号、观察范围、地点、主题、标题、正文。来源编号对应同一文件的 `refs`。来源有些是一手资料，有些是后来的机构整理，原件的可用性由各机构维护。
 
 [Gapminder Fast Track](https://github.com/open-numbers/ddf--gapminder--fasttrack) 和 [Systema Globalis](https://github.com/open-numbers/ddf--gapminder--systema_globalis) 提供 12 个地区的序列，采用资料库的地区定义回溯，早年往往为重建值或插值。部分近期值含预测，2026 年按估计或预测阅读。横轴为公历年，数组下标 0 对应 1895。缺值保留为空，折线不跨缺口，本站不另作插值。下表指向提取时的具体版本。
 
@@ -40,140 +52,140 @@
 
 ## 逐年入口
 
-| 年份 | 纪事 | 这一年可以先看 |
-| --- | ---: | --- |
-| [1895](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1895) | 8 | 北京 · 来京应试的人，把考题放到了一边 ／ 京都 · 街上的车，接上了电 |
-| [1896](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1896) | 7 | 雅典 · 谁能站上运动场？ ／ 北京 · 设一所大学的提案 |
-| [1897](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1897) | 7 | 波士顿 · 把街上的轨道移到地下 ／ 英国与荷兰 · 用不同的方法量同一个比值 |
-| [1898](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1898) | 7 | 巴黎 · 半年内，两种新元素 ／ 北京 · 京师大学堂创办 |
-| [1899](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1899) | 7 | 海牙 · 争端有了常设仲裁机构 ／ 香港 · 一块石头有了保护条例 |
-| [1900](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1900) | 7 | 美国 · 普查表问失业几个月 ／ 德国 · 能量也能按份计数吗？ |
-| [1901](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1901) | 7 | 香港 · 一张差饷单背后的条例 ／ 神户、马关 · 山阳铁路通到马关 |
-| [1902](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1902) | 7 | 北京 · 一所大学的八十四节章程 ／ 东京 · 六公里多的新线 |
-| [1903](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1903) | 7 | 北京 · 谁站在合影里？ ／ 东京 · 新桥到品川有了市内电车 |
-| [1904](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1904) | 7 | 香港 · 从坚尼地城坐到筲箕湾 ／ 东京 · 中野方向开行电车 |
-| [1905](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1905) | 7 | 上海 · 换一家书局再印一次 ／ 大阪、神户 · 阪神电车开业 |
-| [1906](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1906) | 8 | 芬兰 · 选票的另一面是候选人名单 ／ 上海 · 把疆域装进二十五幅彩图 |
-| [1907](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1907) | 8 | 芬兰 · 议会里有了十九位女性 ／ 上海 · 印书馆里的小学 |
-| [1908](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1908) | 7 | 北京 · 一笔退款与一张留学计划 ／ 京都 · 市营电车拿到了铺轨许可 |
-| [1909](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1909) | 8 | 牛津 · 女导师有了自己的组织 ／ 北京 · 计划中的一百，榜上的四十七 |
-| [1910](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1910) | 8 | 牛津 · 在这里读书，算大学的学生吗？ ／ 香港 · 红磡以北的一条铁路线 |
-| [1911](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1911) | 7 | 北京 · 清华园里的留学预备教育 ／ 东京、名古屋 · 中央本线贯通名古屋 |
-| [1912](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1912) | 7 | 香港 · 港岛开了一所大学 ／ 京都 · 市营电车开上四条通 |
-| [1913](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1913) | 7 | 北京 · 读完预科，还要再考吗？ ／ 东京 · 京王开始营业 |
-| [1914](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1914) | 13 | 牛津 · 走进讲堂不必有人陪同 ／ 北京 · 从一次演说到学校的精神 |
-| [1915](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1915) | 8 | 牛津 · 从听课到受邀授课 ／ 上海 · 封面上还少一个「新」字 |
-| [1916](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1916) | 7 | 北京 · 学校借钱盖楼 ／ 京都 · 电车里第一次出现广告 |
-| [1917](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1917) | 8 | 牛津 · 谁来支付考试费用？ ／ 中国 · 翻到第三卷的最后一期 |
-| [1918](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1918) | 7 | 英国 · 一张要看年龄与财产的选票 ／ 中国 · 一篇小说出现在第四卷第五号 |
-| [1919](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1919) | 7 | 北京 · 学生集会，工人随后加入 ／ 东京 · 从东京站直达中野 |
-| [1920](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1920) | 14 | 上海 · 一份德文著作有了完整的中文本 ／ 京都 · 电车与电力归在同一个部门 |
-| [1921](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1921) | 7 | 浙江萧山 · 村里的农民大会 ／ 神奈川 · 茅崎与寒川之间铺通铁路 |
-| [1922](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1922) | 8 | 英国 · 夫妻可以互相继承吗？ ／ 江西安源 · 矿工和铁路工人一起停工 |
-| [1923](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1923) | 7 | 京汉铁路沿线 · 两万多人停下列车 ／ 东京 · 目黑蒲田电铁开业 |
-| [1924](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1924) | 7 | 广州 · 给乡村组织者开的讲习所 ／ 日本 · 元旦生效的轨道法 |
-| [1925](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1925) | 7 | 上海、广州与香港 · 从上海的抗议到两地罢工 ／ 东京 · 山手线终于绕成一圈 |
-| [1926](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1926) | 8 | 英国 · 拥有之后，谁能决定转让？ ／ 上海 · 三次起义的开端 |
-| [1927](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1927) | 7 | 湖南 · 把乡村里的变化写成报告 ／ 东京 · 浅草到上野走地下 |
-| [1928](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1928) | 8 | 英国 · 十年后，选票的条件拉齐了 ／ 井冈山 · 田地如何分配，写进土地法 |
-| [1929](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1929) | 7 | 江西南部 · 从井冈山到赣南 ／ 东京、下关 · 两趟特急有了名字 |
-| [1930](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1930) | 7 | 上海 · 写作者结成「左联」 ／ 东京、神户 · 一趟名叫燕的超特急 |
-| [1931](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1931) | 7 | 江西瑞金 · 瑞金的临时政府 ／ 群马、新潟 · 清水隧道接通上越线 |
-| [1932](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1932) | 7 | 陕西与甘肃交界 · 陕甘边的队伍改编 ／ 京都 · 有电线却没有钢轨的车 |
-| [1933](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1933) | 7 | 四川通江、南江与巴中 · 三个县连成一片根据地 ／ 东京、成田 · 从上野公园一路到成田 |
-| [1934](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1934) | 7 | 湘江 · 渡江前后的人数 ／ 京都 · 下火车后到哪里问路 |
-| [1935](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1935) | 7 | 北平 · 学生走出校园 ／ 名古屋、岐阜 · 先连起线路，再合并公司 |
-| [1936](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1936) | 7 | 西安 · 西安事变与谈判 ／ 日本关西 · 盛夏车厢有了冷气 |
-| [1937](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1937) | 7 | 北平卢沟桥 · 卢沟桥的七月七日 ／ 京都 · 电车和巴士一起做调查 |
-| [1938](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1938) | 7 | 香港 · 挂着公司招牌的办事处 ／ 京都 · 只在早高峰开的快车 |
-| [1939](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1939) | 7 | 河北唐县 · 加拿大医生在唐县的最后一年 ／ 京都 · 限汽油，巴士也停了 |
-| [1940](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1940) | 7 | 丹麦与挪威 · 战争越过北海 ／ 延安 · 一支来自东南亚的探访团 |
-| [1941](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1941) | 7 | 东欧 · 东线战事扩大 ／ 香港与广东 · 被困香港的作家们 |
-| [1942](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1942) | 7 | 华沙 · 从隔离区被强行带走的人 ／ 延安 · 作品写给谁看？ |
-| [1943](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1943) | 7 | 华沙 · 被围困者的抵抗 ／ 陕甘宁边区 · 十天之内的两份决定 |
-| [1944](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1944) | 7 | 延安 · 美军观察组来到延安 ／ 京都 · 巴士用的木炭开始自己生产 |
-| [1945](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1945) | 7 | 重庆 · 从八月底谈到双十节 ／ 日本 · 运输与通信分家 |
-| [1946](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1946) | 7 | 北平 · 学生为同学走上街头 ／ 京都 · 学生回数票停售 |
-| [1947](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1947) | 7 | 南京与北平 · 四座城市的学生在南京会合 ／ 京都 · 卡车改装后载客 |
-| [1948](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1948) | 7 | 香港与北平 · 一批批从香港北上的旅客 ／ 京都 · 同一年，两次改票价 |
-| [1949](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1949) | 7 | 北京 · 学校的大门向谁打开？ ／ 京都 · 团体出门可以包车 |
-| [1950](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1950) | 7 | 北京 · 婚姻中的选择权 ／ 新宿、箱根 · 从新宿一车坐到温泉乡 |
-| [1951](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1951) | 7 | 北京与天津 · 大学教师参加学习会 ／ 京都 · 学生早上坐校车，游人晚上看古都 |
-| [1952](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1952) | 7 | 成都与重庆 · 沿着铁轨从成都到重庆 ／ 日本关西 · 冬天的车厢恢复供暖 |
-| [1953](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1953) | 7 | 全国高校 · 院系调整后扩大招生 ／ 京都 · 一整天，全市每条巴士线 |
-| [1954](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1954) | 8 | 北京 · 平等延伸到家庭内部 ／ 日本关西 · 坐特急时看电视 |
-| [1955](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1955) | 7 | 中国内地 · 一套全集要出多少年？ ／ 京都 · 观光巴士有了固定班次 |
-| [1956](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1956) | 7 | 吉林长春 · 第一批「解放」载重车 ／ 京都 · 只在夏天出发的纳凉巴士 |
-| [1957](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1957) | 7 | 武汉 · 火车和汽车共用一座桥 ／ 东京 · 动物园里悬着一列车 |
-| [1958](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1958) | 7 | 北京 · 北京电视台开播 ／ 京都 · 从市区乘巴士上比叡山 |
-| [1959](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1959) | 7 | 黑龙江大庆 · 勘探队找到一片油田 ／ 东海道 · 修学旅行也有了专列 |
-| [1960](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1960) | 7 | 辽宁鞍山 · 钢厂的管理办法上了报告 ／ 东京 · 地铁开上另一家公司的线路 |
-| [1961](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1961) | 7 | 广州 · 农村公社的六十条规则 ／ 大阪 · 环状线开了，还要等三年才能绕行 |
-| [1962](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1962) | 7 | 农村人民公社 · 村里的账算到哪一级？ ／ 京都 · 五条深夜巴士线 |
-| [1963](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1963) | 7 | 中国与阿尔及利亚 · 赴非洲的第一支医疗队 ／ 东京、所泽 · 一列车连起十节车厢 |
-| [1964](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1964) | 7 | 山西昔阳 · 一个生产大队登上全国报纸 ／ 东京、新大阪 · 第一段新干线开通 |
-| [1965](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1965) | 7 | 河南林县 · 红旗渠的水来了 ／ 日本 · 绿色窗口背后的计算机 |
-| [1966](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1966) | 7 | 河北邢台 · 相隔两周的两场地震 ／ 浦贺 · 程序开始参与调度 |
-| [1967](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1967) | 7 | 北京 · 为东非的一条铁路签约 ／ 新大阪、博多 · 卧铺特急名叫月光 |
-| [1968](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1968) | 12 | 南京 · 汽车和火车都能过江 ／ 京都 · 巴士上装了投币箱 |
-| [1969](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1969) | 7 | 北京 · 第一条城市地铁建成 ／ 京都 · 无轨电车谢幕，第二天巴士接班 |
-| [1970](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1970) | 8 | 英国 · 同一份工作，两种薪酬 ／ 长江葛洲坝 · 一项历时十八年的水利工程 |
-| [1971](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1971) | 7 | 联合国大会 · 中国在联合国的代表席位 ／ 札幌 · 地下列车用上橡胶轮胎 |
-| [1972](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1972) | 8 | 美国 · 学校拿的是谁的经费？ ／ 上海 · 上海公报发表 |
-| [1973](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1973) | 7 | 中国稻作区 · 把杂交优势带进稻田 ／ 京都 · 导盲犬也能上车了 |
-| [1974](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1974) | 8 | 华盛顿 · 申请贷款，婚姻能否成为理由？ ／ 中国海军 · 「长征一号」入列 |
-| [1975](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1975) | 7 | 中国航天 · 卫星升空后，还要回来 ／ 冈山、博多 · 新干线的西端到了博多 |
-| [1976](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1976) | 7 | 河北唐山与丰南 · 七月的唐山大地震 ／ 京都 · 一本回数票能坐几家车 |
-| [1977](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1977) | 7 | 全国考场 · 恢复高考的冬天 ／ 宫崎 · 试验列车离开轨面 |
-| [1978](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1978) | 7 | 西北、华北与东北 · 三片地区，一项造林工程 ／ 京都 · 市电最后一天 |
-| [1979](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1979) | 7 | 广东蛇口 · 对外开放的工业区落在蛇口 ／ 京都 · 一张定期票往返学校 |
-| [1980](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1980) | 7 | 北京 · 一封有关生育的公开信 ／ 京都 · 地铁车厢先到了 |
-| [1981](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1981) | 7 | 日本大阪 · 中国女排的第一个世界冠军 ／ 京都 · 第一程地铁要多少钱 |
-| [1982](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1982) | 7 | 中国农村 · 包产到户得到确认 ／ 大宫 · 同一个起点，两条新干线 |
-| [1983](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1983) | 7 | 湖南长沙 · 「银河」计算机通过鉴定 ／ 京都 · 一日券跨过三套线路 |
-| [1984](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1984) | 7 | 大连至北海 · 十四个港口城市扩大开放 ／ 岩手 · 三陆铁路开业 |
-| [1985](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1985) | 7 | 中国农村 · 农产品可以按合同收购 ／ 上野、大宫 · 去东北和新潟可以从上野上车 |
-| [1986](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1986) | 7 | 中国内地 · 从一颗卫星到一张通信网 ／ 京都 · 地面开快车，地下找遗迹 |
-| [1987](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1987) | 7 | 香港 · 经香港回乡探亲 ／ 日本 · 国铁分拆，七家JR诞生 |
-| [1988](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1988) | 7 | 全国城镇 · 单位分房开始走向转变 ／ 津轻海峡、濑户内海 · 一条隧道，一座大桥 |
-| [1989](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1989) | 13 | 北京 · 社区里的居委会有了组织法 ／ 日本 · 普通铁路线上跑出时速130公里 |
-| [1990](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1990) | 7 | 辽宁沈阳与大连 · 沈阳到大连的高速公路通了 ／ 大阪 · 直线电机开进地铁 |
-| [1991](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1991) | 7 | 浙江秦山 · 核电站把电送入电网 ／ 京都 · 驾驶席上的女性 |
-| [1992](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1992) | 7 | 武昌、深圳、珠海与上海 · 一路向南谈市场 ／ 福岛、山形 · 新干线也走既有铁路 |
-| [1993](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1993) | 7 | 全国高校 · 「211」三个数字从哪里来？ ／ 京都 · 从北山继续向北 |
-| [1994](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1994) | 7 | 北京 · 劳动法表决通过 ／ 大阪 · 机场开航前，列车先到了 |
-| [1995](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1995) | 8 | 北京 · 一份写给未来的行动纲领 ／ 京都 · 元旦开卖的巴士日票 |
-| [1996](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1996) | 7 | 北京 · 四天的全国卫生工作会议 ／ 日本关西 · 几家私铁共用一张卡 |
-| [1997](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1997) | 7 | 香港 · 跨过午夜的交接仪式 ／ 京都 · 上巴士少了一道台阶 |
-| [1998](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1998) | 7 | 全国城镇 · 城镇职工的医疗保险 ／ 京都 · 地铁时刻表上了网 |
-| [1999](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=1999) | 8 | 卢旺达 · 配偶去世后，谁能继承？ ／ 澳门 · 澳门的十二月二十日 |
-| [2000](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2000) | 7 | 贵州 · 三个水电工程同一天开工 ／ 京都 · 一日券少付两百日元 |
-| [2001](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2001) | 13 | 格尔木与拉萨 · 青藏铁路两地同时开工 ／ 京都 · 给巴士优先通行的路段 |
-| [2002](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2002) | 7 | 江苏、山东与北京 · 从动工到通水要多久？ ／ 京都 · 车快到了，邮箱里有提醒 |
-| [2003](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2003) | 7 | 酒泉 · 神舟五号载人往返 ／ 那霸 · 从机场坐单轨去首里 |
-| [2004](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2004) | 7 | 挪威新奥尔松 · 北极圈里的黄河站 ／ 京都 · 两条巴士线凭票换乘 |
-| [2005](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2005) | 7 | 中国农村 · 农业税的最后几天 ／ 京都 · 六百多处站牌添了二维码 |
-| [2006](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2006) | 7 | 中国城乡 · 进城务工的人能得到哪些服务？ ／ 京都 · 深夜只下不上的车站 |
-| [2007](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2007) | 7 | 全国城镇 · 居民医保开始试点 ／ 京都 · 出门前先查怎么换车 |
-| [2008](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2008) | 7 | 北京与天津 · 北京与天津之间开通城际高铁 ／ 京都 · 暑假带两个孩子搭车 |
-| [2009](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2009) | 7 | 中国农村 · 农村居民养老保险试点 ／ 京都 · 祇园多了一班夜巴士 |
-| [2010](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2010) | 7 | 上海 · 在上海看世界 ／ 京都 · 从车厢里的广告到站牌上的广告 |
-| [2011](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2011) | 7 | 利比亚 · 三万多人分批撤离 ／ 京都 · 地铁三十岁，添了一个新面孔 |
-| [2012](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2012) | 8 | 肯尼亚 · 一块地的登记簿里写谁？ ／ 西太平洋 · 到海面下七千米去 |
-| [2013](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2013) | 9 | 肯尼亚 · 房子交给谁来管理？ ／ 纽约 · 十六岁生日的发言 |
-| [2014](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2014) | 7 | 上海与香港 · 沪港通开始交易 ／ 岩手 · 三陆铁路全线复驶 |
-| [2015](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2015) | 7 | 北京 · 屠呦呦获得诺贝尔奖 ／ 长野、金泽 · 北陆新干线延伸到金泽 |
-| [2016](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2016) | 13 | 地球轨道 · 在太空生活三十天 ／ 青森、北海道 · 新干线驶入北海道 |
-| [2017](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2017) | 7 | 中国高铁网 · 今天命名，明天开行 ／ 日光 · 去温泉还能坐上蒸汽列车 |
-| [2018](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2018) | 7 | 广东珠海 · 连接三座城市的跨海桥 ／ 日本关东 · 把蒸汽机车修到能载客 |
-| [2019](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2019) | 7 | 中国内地 · 四家运营商领到 5G 牌照 ／ 日本关东 · 相铁和JR接通了 |
-| [2020](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2020) | 13 | 中国 · 把一辆车送往另一个星球 ／ 东京 · 直通地铁的列车有了指定席 |
-| [2021](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2021) | 7 | 地球轨道 · 天和核心舱迎来首批住客 ／ 日本 · 车站无障碍改造如何筹钱 |
-| [2022](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2022) | 8 | 塞拉利昂 · 习惯法下的土地属于谁？ ／ 海南文昌 · 问天实验舱升空 |
-| [2023](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2023) | 13 | 香港 · 高铁通车前，司机先练车 ／ 日本关东 · 定期票也分高峰和错峰 |
-| [2024](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2024) | 7 | 内蒙古四子王旗 · 从月球背面到草原 ／ 金泽、敦贺 · 北陆新干线又向前一段 |
-| [2025](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2025) | 8 | 大阪 · 半年长的临时城市落幕 ／ 联合国 · 三十年后重看女童入学 |
-| [2026](https://mingtat.github.io/tiny-lab/?v=20261231-3#history-window?year=2026) | 8 | 香港 · 从沙田走进一幅画 ／ 东京 · 车站旁长出一座新城 |
+| 年份 | 纪事 | 统计 | 这一年可以先看 |
+| --- | ---: | ---: | --- |
+| [1895](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1895) | 13 | 11 | 北京 · 来京应试的人，把考题放到了一边 ／ 京都 · 街上的车，接上了电 |
+| [1896](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1896) | 13 | 11 | 日本 · 民法分编公布 ／ 西弗吉尼亚州 · 乡村邮件送到家 |
+| [1897](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1897) | 12 | 11 | 波士顿 · 把街上的轨道移到地下 ／ 埃及·开罗 · 为文物专门盖一座楼 |
+| [1898](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1898) | 13 | 11 | 刚果·马塔迪 · 刚果河畔的一张通车合照 ／ 巴黎 · 半年内，两种新元素 |
+| [1899](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1899) | 12 | 11 | 海牙 · 争端有了常设仲裁机构 ／ 昆士兰 · 只执政了七天 |
+| [1900](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1900) | 13 | 11 | 西澳大利亚 · 最后一地投下赞成票 ／ 香港 · 谁有权使用一块地？ |
+| [1901](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1901) | 12 | 11 | 香港 · 一张差饷单背后的条例 ／ 美国办公室 · 数字键盘连上打孔机 |
+| [1902](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1902) | 13 | 11 | 日本 · 东京与伦敦结盟 ／ 埃及·开罗 · 开罗新馆开门 |
+| [1903](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1903) | 12 | 11 | 俄亥俄州·纽瓦克 · 摄影师也有蜜月照 ／ 德国·克里米乔 · 罢工工人过半是女性 |
+| [1904](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1904) | 12 | 11 | 今纳米比亚 · 赫雷罗人起义 ／ 维多利亚州 · 女性组成政治团体 |
+| [1905](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1905) | 12 | 11 | 奥地利 · 设计落在饭桌上 ／ 上海 · 换一家书局再印一次 |
+| [1906](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1906) | 13 | 11 | 墨尔本 · 凯利一伙登上银幕 ／ 日本 · 寄钱也可以转账 |
+| [1907](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1907) | 13 | 11 | 上海 · 印书馆里的小学 ／ 南非·德兰士瓦 · 一份证件要留下指纹 |
+| [1908](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1908) | 13 | 11 | 日本 · 食谱还要解释菜名 ／ 意大利南部 · 清晨五点二十分，海峡两岸震动 |
+| [1909](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1909) | 13 | 11 | 日本 · 鲜味装进商品 ／ 德国 · 邮局也能转账 |
+| [1910](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1910) | 14 | 11 | 肯尼亚·内罗毕 · 给自然标本找一个家 ／ 香港 · 红磡以北的一条铁路线 |
+| [1911](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1911) | 13 | 11 | 意大利 · 点烟用得了多久 ／ 日本 · 女性自己的刊物 |
+| [1912](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1912) | 12 | 11 | 未来的堪培拉 · 一座首都的设计竞赛 ／ 英吉利海峡 · 美国女飞行员飞越海峡 |
+| [1913](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1913) | 12 | 11 | 北京 · 读完预科，还要再考吗？ ／ 俄国 · 把歌剧印成一本书 |
+| [1914](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1914) | 18 | 11 | 日本 · 欧洲战火牵动东亚 ／ 悉尼 · 校园里多了一个女性团体 |
+| [1915](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1915) | 14 | 11 | 纽约 · 火车站走进暗房 ／ 上海 · 封面上还少一个「新」字 |
+| [1916](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1916) | 12 | 11 | 南非·德班 · 踢球的人有了自己的协会 ／ 日本 · 寺内内阁登场 |
+| [1917](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1917) | 13 | 11 | 德国 · 每天一百七十克面包 ／ 美国书店 · 走进商界的女主角 |
+| [1918](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1918) | 13 | 11 | 澳大利亚各州 · 五百万人 ／ 南非 · 妇女代表团要求谈谈通行证 |
+| [1919](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1919) | 13 | 11 | 北京 · 学生集会，工人随后加入 ／ 悉尼 · 毕业生选出首位女性校务委员 |
+| [1920](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1920) | 19 | 11 | 日本 · 新妇人协会成立 ／ 上海 · 一份德文著作有了完整的中文本 |
+| [1921](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1921) | 13 | 11 | 美国电报网 · 照片也能发电报 ／ 日本 · 首相遇刺于东京站 |
+| [1922](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1922) | 13 | 11 | 日本 · 女性可以参加政治集会 ／ 德国 · 铁路停摆与生活补贴 |
+| [1923](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1923) | 13 | 11 | 德国 · 一美元换七千多马克 ／ 埃及·开罗 · 法学和医学走进大学 |
+| [1924](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1924) | 12 | 11 | 墨尔本菲茨罗伊 · 纸币在哪里印出来？ ／ 法国·巴黎 · 赔款先从货币谈起 |
+| [1925](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1925) | 12 | 11 | 上海、广州与香港 · 从上海的抗议到两地罢工 ／ 日本 · 普选依然有边界 |
+| [1926](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1926) | 13 | 11 | 日本 · 屏幕里只有一个字 ／ 马萨诸塞州奥本 · 从姨妈的农场起飞 |
+| [1927](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1927) | 12 | 11 | 华盛顿与纽约 · 通话时看到对方 ／ 南非·德班 · 跨河的新通道 |
+| [1928](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1928) | 14 | 11 | 埃及·吉萨 · 建一座可以长久使用的校园 ／ 英国·伦敦 · 潘克赫斯特去世的那一年 |
+| [1929](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1929) | 12 | 11 | 德国 · 一本书还没上市就售罄 ／ 澳大利亚联邦 · 同一部电影为什么审两次？ |
+| [1930](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1930) | 13 | 11 | 墨尔本 · 从最后一名到墨尔本杯冠军 ／ 香港 · 在香港成立的越南政党 |
+| [1931](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1931) | 12 | 11 | 江西瑞金 · 瑞金的临时政府 ／ 美国 · 简·亚当斯的和平工作 |
+| [1932](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1932) | 12 | 11 | 日本 · 农业研究中的新名字 ／ 肯尼亚·基苏木 · 铁路从湖港向西延伸 |
+| [1933](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1933) | 12 | 11 | 华盛顿 · 铁路就业写进紧急法案 ／ 芬兰 · 凳子不用时放哪儿 |
+| [1934](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1934) | 12 | 11 | 南非 · 下班后去学读写 ／ 澳大利亚口岸 · 一道苏格兰盖尔语听写题 |
+| [1935](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1935) | 12 | 11 | 欧洲·萨尔 · 投票改变边界 ／ 北平 · 学生走出校园 |
+| [1936](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1936) | 12 | 11 | 霍巴特 · 动物园里最后一只已知的袋狼 ／ 日本 · 游泳池里的金牌 |
+| [1937](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1937) | 12 | 11 | 北平卢沟桥 · 卢沟桥的七月七日 ／ 乌干达·坎帕拉 · 技术学校有了中学之后的课程 |
+| [1938](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1938) | 12 | 11 | 日本 · 司法考试榜上的三人 ／ 德国 · 医保名单上消失的牙医 |
+| [1939](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1939) | 13 | 11 | 日本 · 电影受到专门立法 ／ 德国 · 当公务职位与党籍挂钩 |
+| [1940](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1940) | 13 | 11 | 南非 · 一个跨群体联合阵线的女主席 ／ 延安 · 一支来自东南亚的探访团 |
+| [1941](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1941) | 12 | 11 | 德国·巴伐利亚 · 教室墙上的十字架 ／ 日本 · 向美国与英国宣战 |
+| [1942](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1942) | 13 | 11 | 澳大利亚 · 丧偶后，谁来负担孩子的生活费 ／ 美国海外驻军 · 寄家书不用再贴邮票 |
+| [1943](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1943) | 13 | 11 | 陕甘宁边区 · 十天之内的两份决定 ／ 德国·柏林 · 体育宫里的战时动员 |
+| [1944](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1944) | 12 | 11 | 日本 · 工厂检查员的身份 ／ 澳大利亚 · 失业和生病有了补助，资格却不相同 |
+| [1945](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1945) | 13 | 11 | 法国·兰斯 · 在兰斯签字 ／ 日本 · 旧法废止，选举法改写 |
+| [1946](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1946) | 12 | 11 | 埃及·开罗 · 阿拉伯语文教育并入大学 ／ 日本 · 三十九位女性进入众议院 |
+| [1947](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1947) | 12 | 11 | 中欧 · 寒潮让工厂停产 ／ 加利福尼亚州 · 惠普办理公司登记 |
+| [1948](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1948) | 14 | 11 | 澳大利亚 · 一周工作四十小时 ／ 黄金海岸 · 大学学院落地西非 |
+| [1949](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1949) | 12 | 11 | 北京 · 学校的大门向谁打开？ ／ 堪培拉 · 从议员席走进内阁 |
+| [1950](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1950) | 13 | 11 | 东京·骏河台 · 一座教堂的木纹 ／ 北京 · 婚姻中的选择权 |
+| [1951](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1951) | 12 | 11 | 费城 · 人口普查局接收一台计算机 ／ 日本 · 同一天签下两份条约 |
+| [1952](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1952) | 13 | 11 | 肯尼亚 · 游击战与紧急状态 ／ 美国办公室 · 转动名片簿找人 |
+| [1953](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1953) | 14 | 11 | 联邦德国 · 安置流离失所者 ／ 埃及·开罗 · 大学换上城市的名字 |
+| [1954](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1954) | 14 | 11 | 澳大利亚内陆 · 同一堂课的两张照片 ／ 民主德国 · 企业更换所有者 |
+| [1955](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1955) | 13 | 11 | 中国内地 · 一套全集要出多少年？ ／ 日本 · 收音机可以带着走 |
+| [1956](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1956) | 12 | 11 | 日本 · 食品厂多了一条生产线 ／ 美国办公室 · 打错字，先涂掉 |
+| [1957](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1957) | 12 | 11 | 美国办公室 · 能提着走，也有八公斤 ／ 加纳 · 「黄金海岸」有了新国名 |
+| [1958](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1958) | 13 | 11 | 加纳·阿克拉 · 独立后的国家坐到一起 ／ 联邦德国 · 案件变成电视连续剧 |
+| [1959](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1959) | 12 | 11 | 西柏林 · 战后的学生访问团 ／ 堪培拉 · 议会开幕走进电视屏幕 |
+| [1960](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1960) | 12 | 11 | 澳大利亚 · 领取福利，钱却可能不经本人之手 ／ 辽宁鞍山 · 钢厂的管理办法上了报告 |
+| [1961](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1961) | 12 | 11 | 广州 · 农村公社的六十条规则 ／ 美国办公室 · 一颗会旋转的打字球 |
+| [1962](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1962) | 12 | 11 | 东京 · 让版画为版画展招徕观众 ／ 阿尔及利亚 · 阿尔及利亚摆脱法国统治 |
+| [1963](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1963) | 12 | 11 | 美国邮局 · 地址末尾的邮政编码 ／ 德国·西柏林 · 给旧电影一个家 |
+| [1964](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1964) | 12 | 11 | 南非·比勒陀利亚 · 曼德拉被判终身监禁 ／ 澳大利亚 · 钱包里将装进谁的设计 |
+| [1965](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1965) | 12 | 11 | 联邦德国 · 跨过边界之后 ／ 河南林县 · 红旗渠的水来了 |
+| [1966](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1966) | 12 | 11 | 澳大利亚 · 结婚后还能留在原来的岗位 ／ 日本 · 女演员进入文化功劳者名单 |
+| [1967](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1967) | 13 | 11 | 北京 · 为东非的一条铁路签约 ／ 南非·开普敦 · 清晨六点前，移植的心脏开始跳动 |
+| [1968](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1968) | 17 | 11 | 南京 · 汽车和火车都能过江 ／ 京都 · 巴士上装了投币箱 |
+| [1969](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1969) | 13 | 11 | 美国科研机构 · 计算机开始彼此联网 ／ 澳大利亚 · 同样的工作，先要证明与谁相同 |
+| [1970](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1970) | 14 | 11 | 埃及·菲莱岛 · 一座岛上的文物如何搬走？ ／ 长江葛洲坝 · 一项历时十八年的水利工程 |
+| [1971](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1971) | 12 | 11 | 德国·柏林 · 十九年后，电话再接通 ／ 日本 · 不用再为面找碗 |
+| [1972](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1972) | 13 | 11 | 澳大利亚 · 把女性的诉求带进选举 ／ 华盛顿 · 修正案在参议院过关 |
+| [1973](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1973) | 13 | 11 | 中国稻作区 · 把杂交优势带进稻田 ／ 联邦德国 · 体育节目迎来女主持人 |
+| [1974](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1974) | 14 | 11 | 日本 · 一个形象的设计年份 ／ 澳大利亚 · 最低工资也要男女相同 |
+| [1975](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1975) | 12 | 11 | 地球轨道 · 两国飞船在轨道上相接 ／ 中国航天 · 卫星升空后，还要回来 |
+| [1976](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1976) | 12 | 11 | 南非·索韦托 · 抗议人群遭到镇压 ／ 日本 · 日本常驻联合国代表团的公使 |
+| [1977](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1977) | 12 | 11 | 联邦德国 · 一本由女性为女性办的杂志 ／ 纽约与华盛顿 · 最后一趟铁路邮局 |
+| [1978](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1978) | 12 | 11 | 悉尼 · 从一次游行到每年的街头节日 ／ 埃塞俄比亚·拉利贝拉 · 从整块岩石中凿出教堂 |
+| [1979](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1979) | 13 | 11 | 广东蛇口 · 对外开放的工业区落在蛇口 ／ 墨尔本 · 在收音机里听见自己的母语 |
+| [1980](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1980) | 13 | 11 | 日本 · 半年生产五百多万辆车 ／ 北京 · 一封有关生育的公开信 |
+| [1981](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1981) | 12 | 11 | 美国电脑市场 · IBM 的个人电脑 ／ 日本大阪 · 中国女排的第一个世界冠军 |
+| [1982](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1982) | 12 | 11 | 阿尔及利亚·阿杰尔高原 · 沙漠里，石头记录了另一种环境 ／ 犹他州 · 人造心脏工作的 112 天 |
+| [1983](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1983) | 13 | 11 | 联邦德国 · 议院提前解散 ／ 南非 · 一部长篇，一本短篇集 |
+| [1984](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1984) | 12 | 11 | 堪培拉 · 国歌和国家代表色定下来 ／ 德国·路德维希港 · 一根线带来新频道 |
+| [1985](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1985) | 13 | 11 | 中国农村 · 农产品可以按合同收购 ／ 日本 · 雇用机会写进法律 |
+| [1986](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1986) | 12 | 11 | 日本 · 餐桌偏爱重口味 ／ 美国零售业 · 给小公司开的办公用品店 |
+| [1987](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1987) | 12 | 11 | 美国电脑市场 · 电脑里的硬盘缩小了 ／ 马里 · 旱灾中的两代人 |
+| [1988](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1988) | 14 | 11 | 马里·廷巴克图 · 城边的沙子也写进了决定 ／ 德国·基尔 · 州议会公布调查报告 |
+| [1989](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1989) | 19 | 11 | 德国 · 一份周报算不过来的账 ／ 堪培拉 · 为首都领地议会投下第一票 |
+| [1990](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1990) | 13 | 11 | 悉尼 · 一位女高音告别歌剧院 ／ 辽宁沈阳与大连 · 沈阳到大连的高速公路通了 |
+| [1991](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1991) | 13 | 11 | 浙江秦山 · 核电站把电送入电网 ／ 美国 · 两个一半，三幅肖像 |
+| [1992](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1992) | 13 | 11 | 日本 · 音乐能录进小碟 ／ 塞内加尔 · 决赛圈多了四支球队 |
+| [1993](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1993) | 12 | 11 | 美国家庭 · 办公时间也可以在家上班 ／ 德国·柏林 · 审判与一个人的尊严 |
+| [1994](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1994) | 12 | 11 | 北京 · 劳动法表决通过 ／ 美国办公室 · 秘书这个职业的性别比例 |
+| [1995](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1995) | 15 | 11 | 欧洲 · 穿过边境时少了一道手续 ／ 北京 · 一份写给未来的行动纲领 |
+| [1996](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1996) | 13 | 11 | 悉尼 · 两端郊区之间有了直达车 ／ 日本 · 接入互联网的新入口 |
+| [1997](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1997) | 12 | 11 | 香港 · 跨过午夜的交接仪式 ／ 肯尼亚·图尔卡纳湖 · 湖畔既有候鸟，也有远古化石 |
+| [1998](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1998) | 12 | 11 | 日本 · 番茄走进银座的锅 ／ 英国 · 玩笑长成一部获奖小说 |
+| [1999](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=1999) | 13 | 11 | 美国航天局 · 航天飞机首次由女性指挥 ／ 悉尼 · 用二十五分钟告别这一年 |
+| [2000](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2000) | 12 | 11 | 非洲统一组织 · 把建立新联盟的决定写进法案 ／ 香港 · 一部新片里的旧香港 |
+| [2001](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2001) | 18 | 11 | 意大利·米兰 · 一所大学的四种看法 ／ 东京三鹰 · 开馆以前，大家先笑一声 |
+| [2002](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2002) | 13 | 11 | 墨尔本 · 联邦广场迎接行人 ／ 美国家庭 · 扫地机自己找路 |
+| [2003](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2003) | 13 | 11 | 酒泉 · 神舟五号载人往返 ／ 德国 · 用未来年份命名的改革 |
+| [2004](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2004) | 12 | 11 | 日本 · 火锅里倒入豆浆 ／ 墨尔本 · 州立图书馆要把书库建到外地 |
+| [2005](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2005) | 12 | 11 | 美国电脑市场 · IBM 个人电脑业务易主 ／ 中国农村 · 农业税的最后几天 |
+| [2006](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2006) | 12 | 11 | 南非 · 同性伴侣可以合法结婚 ／ 日本 · 怀孕与工作待遇 |
+| [2007](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2007) | 12 | 11 | 白俄罗斯 · 管道经过谁的土地 ／ 华盛顿 · 众议院迎来首位女议长 |
+| [2008](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2008) | 12 | 11 | 北京与天津 · 北京与天津之间开通城际高铁 ／ 京都 · 暑假带两个孩子搭车 |
+| [2009](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2009) | 13 | 11 | 中国农村 · 农村居民养老保险试点 ／ 悉尼 · 音乐节和灯光节相遇 |
+| [2010](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2010) | 13 | 11 | 日本 · 炎热留下一个字 ／ 上海 · 在上海看世界 |
+| [2011](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2011) | 12 | 11 | 美国应用商店 · 软件可以按期订阅 ／ 东京 · 花园和家怎样共用一块地 |
+| [2012](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2012) | 13 | 11 | 南非 · 一座射电天文台，选了两块大陆 ／ 星际空间 · 旅行者一号越过边界 |
+| [2013](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2013) | 14 | 11 | 法国·巴黎 · 婚姻和收养一起表决 ／ 肯尼亚 · 房子交给谁来管理？ |
+| [2014](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2014) | 13 | 11 | 悉尼 · 让不同学科一起研究健康问题 ／ 德国·柏林 · 中国电影在柏林获奖 |
+| [2015](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2015) | 13 | 11 | 北京 · 屠呦呦获得诺贝尔奖 ／ 日本 · 女性的职业发展 |
+| [2016](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2016) | 20 | 10 | 日本 · 电子公司办起养老院 ／ 美国 · 主要政党的首位女性总统候选人 |
+| [2017](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2017) | 13 | 11 | 国际空间站 · 在太空累计生活六百多天 ／ 塞拉利昂·科伊杜 · 十六岁的母亲找到支持 |
+| [2018](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2018) | 12 | 11 | 南非·卡那封附近 · 六十四面碟形天线正式启用 ／ 德国 · 党主席首次由女性担任 |
+| [2019](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2019) | 13 | 11 | 欧洲 · 一次性塑料的去向 ／ 悉尼 · 西北地铁第一天迎来十四万多乘客 |
+| [2020](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2020) | 18 | 11 | 悉尼 · 自己选要听的本地新闻 ／ 全国 · 上课的另一块屏幕 |
+| [2021](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2021) | 13 | 11 | 地球轨道 · 天和核心舱迎来首批住客 ／ 火星 · 在另一颗行星上试飞 |
+| [2022](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2022) | 14 | 11 | 日本 · 战争进入年末投票 ／ 塞拉利昂 · 习惯法下的土地属于谁？ |
+| [2023](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2023) | 18 | 11 | 华盛顿 · 从第一次当选到四十年后 ／ 欧洲航天局 · 看见一千多年前的马头星云 |
+| [2024](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2024) | 13 | 11 | 苏丹 · 在本国一再迁徙 ／ 悉尼 · 机场线架起三公里多的高架桥 |
+| [2025](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2025) | 14 | 11 | 欧元区 · 六月的一次降息 ／ 香港 · 启德的新看台 |
+| [2026](https://mingtat.github.io/tiny-lab/?v=3.0#history-window?year=2026) | 14 | 11 | 莫桑比克·马普托省 · 临时避难所也被水包围 ／ 香港 · 从沙田走进一幅画 |
 
 ## 复查与补充
 
